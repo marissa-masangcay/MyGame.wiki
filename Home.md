@@ -9,19 +9,25 @@ The game uses normal platformer physics. A player can move and jump. They will h
 
 ### Level Design
 
-Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
+Still considering making different levels or making an endless scroller. 
 
-Since the controls rely on swipes and not a joystick like normal platformers, levels should be laid out horizontally. Levels should not force a player to backtrack. It is best to design levels so the player can flow through them without having to repeatedly stop.
+If endless scroller, the player will have to use the same mechanics throughout the game, will try to make it harder as they get further in the game.
+
+If different levels, the levels will become increasingly more challenging. 
+
+Since the player has to jump up it will have a vertical layout.
+
+//Levels should be focused around a single puzzle that either introduces a new mechanic, tests the players recall of an old mechanic, or combines mechanics to create a more challenging experience.
 
 
 ## Technical
-### Scenes
+###Scenes
 * Main Menu (needs continue button to avoid level select when possible)
-* Level Select
+//* Level Select
 * Gameplay
 
 ### Controls/Input
-* Swipe based controls
+  * Swipe based controls
   * Swipe left/right to move left/right
   * Swipe up to jump
   * Tap to cancel movement
@@ -38,7 +44,6 @@ Since the controls rely on swipes and not a joystick like normal platformers, le
     * Player
     * Enemy
   * WorldObject (abstract superclass)
-    * Bacon
     * Keys
     * Gates
 
@@ -53,28 +58,30 @@ Since the controls rely on swipes and not a joystick like normal platformers, le
     * Resolve player/enemy death
 * Control scheme for player
 
-### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
+### Week 4 (7/14 - 7/18/2014) - _finishing a playable build_
 * Implement keys and gates
 * Rewind implementation -- get started on this ASAP!!
   * Start implementing objects immune to rewind
 
-### Week 3 (7/21 - 7/25/2014)
+### Week 5 (7/21 - 7/25/2014)
 * Finish and polish rewind implementation
 * Level design -- playtest often!!
 * Save user data -- how many bacon collected in each level
 
-### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
+### Week 6 (7/28 - 8/1/2014) - _finishing core gameplay_
 * Refine levels -- playtest even more often!!
 * Refine control scheme
 
-### Week 5 (8/4 - 8/8/2014)
+### Week 7 (8/4 - 8/8/2014)
 * Level select scene
 * Determine what other polish is needed
 
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
+### Week 8 (8/11 - 8/15/2014) - _finishing the polish_
 * Work on rewinding particle effects
 * Integrate analytics
 * Screenshots
 * Write game description for App store
 * Play around with Apportable to see if Android release is feasible
+
+
 
