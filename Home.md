@@ -1,3 +1,6 @@
+**P1 -- update GDD to reflect current idea**
+**And start filling in milestones**
+
 ## Game Design
 ### Objective
 Jump up through each obstacle without letting the bottom of the screen (possibly acid or some type of water?) catch up to the player.   
