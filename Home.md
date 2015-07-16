@@ -65,6 +65,7 @@ The levels will have increasingly more enemies and trick platforms as they move 
 
 ### Week 5 (7/21 - 7/25/2014)
 *Make main menu
+*Work on camera to follow character through level
 * Implement enemy physics 
 * Resolve player/enemy death
   *Handle game over
