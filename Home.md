@@ -1,13 +1,10 @@
-**P1 -- update GDD to reflect current idea**
-
-**And start filling in milestones**
 
 ## Game Design
 ### Objective
 Jump up vertically through each level facing different obstacles to reach the end of each level.    
 
 ### Gameplay Mechanics
-The game uses normal platformer physics. A player can move and jump. They will have to jump up and hop around different platforms- some platforms will have enemies that they will have to kill to continue to stand on the platform to make their next move. In order for them to move left and right they will have to tilt the screen in the direction that they want to go.
+The game uses normal platformer physics. A player can tilt left and right to move around and tap the screen to jump. They will have to jump up and hop around on different platforms- some platforms will have enemies that they will have to kill to continue to stand on the platform to make their next move.
 
 //May give power ups the further they make it through each level giving certain powers
 
@@ -64,12 +61,12 @@ The levels will have increasingly more enemies and trick platforms as they move 
 *Put app on phone
 
 ### Week 5 (7/21 - 7/25/2014)
-*Make main menu
 *Work on camera to follow character through level
+*Start level design
 * Implement enemy physics 
 * Resolve player/enemy death
   *Handle game over
-*Start level design
+*Make main menu
 
 ### Week 6 (7/28 - 8/1/2014) - _finishing core gameplay_
 * Continue to work on level design
